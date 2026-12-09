@@ -1,16 +1,18 @@
-FROM amazoncorretto:23
+FROM amazoncorretto:23-al2023-headless
+COPY --from=public.ecr.aws/awsguru/aws-lambda-adapter:1.1.0 /lambda-adapter /opt/extensions/lambda-adapter
 
 WORKDIR /app
-
-# Required by JavaCPP / OpenCV / nd4j-native on Linux
-# RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*
 
 COPY target/OcclupanID-service-1.0.0.jar app.jar
 
 EXPOSE 8080
 ENTRYPOINT ["java", \
-  "-Xms256M", \
-  "-Xmx1G", \
-  "-Dorg.bytedeco.javacpp.maxbytes=2G", \
-  "-Dorg.bytedeco.javacpp.maxphysicalbytes=3500M", \
+  "-XX:+TieredCompilation", \
+  "-XX:TieredStopAtLevel=1", \
+  "-Xms256m", \
+  "-Xmx768m", \
+  "-Duser.home=/tmp", \
+  "-Dorg.bytedeco.javacpp.cachedir=/tmp/.javacpp/cache", \
+  "-Dorg.bytedeco.javacpp.maxbytes=768M", \
+  "-Dorg.bytedeco.javacpp.maxphysicalbytes=1536M", \
   "-jar", "app.jar"]
