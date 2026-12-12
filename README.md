@@ -8,7 +8,7 @@ This backend's main functionality is to provide an endpoint that accepts an imag
 ### Endpoint `/predict` - `POST`
 This endpoint accepts a multipart/form-data request parameter "image" to classify by genus/species.
 
-Note: Although the frontend that currently uses this only sends an image of size 224x224px, this endpoint can accept any sized image and square-center-crops the image before classifying.
+Note: Although the frontend that currently uses this endpoint only sends an image of size 224x224px, this endpoint can accept any sized image and square-center-crops the image before classifying.
 
 Example JSON response on successful call
 ```json
