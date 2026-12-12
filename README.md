@@ -1,5 +1,5 @@
 # OcclupanID-service
-OcclupanID-service is a Java / Spring Boot based backend that holds the trained neural network model from the repository [OcclupanID](https://github.com/mtheory7/OcclupanID) - this repository's documentation will state which occlupanid are currently supported.
+OcclupanID-service is a Java / Spring Boot based backend that holds the trained neural network model from the repository [OcclupanID](https://github.com/mtheory7/OcclupanID) <= this repository's documentation will state which occlupanid are currently supported. OcclupanID-service is currently deployed to AWS Lambda to be used by a simple [frontend](https://github.com/mtheory7/occlupanid-ui).
 
 Genus/species names come from the amazing [HORG - The Holotypic Occlupanid Research Group](https://www.horg.com/horg/)
 
