@@ -1,9 +1,9 @@
 # OcclupanID-service
 OcclupanID-service is a Java / Spring Boot based backend that holds the trained neural network model from the repository [OcclupanID](https://github.com/mtheory7/OcclupanID) - this repository's documentation will state which occlupanid are currently supported.
 
-This backend's main functionality is to provide an endpoint that accepts an image (multipart/form-data) of an occlupanid to classify by genus/species. It returns the most likely candidates in descending order based on the model's prediction. Some [example images](https://github.com/mtheory7/OcclupanID/tree/main/trainingData/data_resized) can be found in the data used to train the model itself.
-
 Genus/species names come from the amazing [HORG - The Holotypic Occlupanid Research Group](https://www.horg.com/horg/)
+
+This backend's main functionality is to provide an endpoint that accepts an image (multipart/form-data) of an occlupanid to classify by genus/species. It returns the most likely candidates in descending order based on the model's prediction. Some [example images](https://github.com/mtheory7/OcclupanID/tree/main/trainingData/data_resized) can be found in the data used to train the model itself.
 
 ### Endpoint `/predict` - `POST`
 This endpoint accepts a multipart/form-data request parameter "image" to classify by genus/species.
