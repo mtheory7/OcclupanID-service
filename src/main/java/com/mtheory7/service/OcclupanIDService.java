@@ -44,6 +44,10 @@ public class OcclupanIDService {
         }
     }
 
+    public String getModelVersion() {
+        return modelResource.getFilename();
+    }
+
     public PredictionResponse classify(InputStream imageStream) throws IOException {
         long startNs = System.nanoTime();
 

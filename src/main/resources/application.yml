@@ -7,6 +7,6 @@ spring:
       max-request-size: 15MB
 
 occlupanid:
-  model-path: classpath:models/deeplearning4jOcclupanidModel1.4.0.zip
+  model-path: classpath:models/deeplearning4jOcclupanidModel1.4.1.zip
   allowed-origins: https://thespecial314.com,https://www.thespecial314.com,https://main.d36kncurtil256.amplifyapp.com,http://localhost:5173,http://localhost:3000 # Override with OCCLUPANID_ALLOWED_ORIGINS Env variable in AWS
   class-names: AdmordorsumFloridensis,AdmordorsumGrongingensis,AspericardisLehmeri,ConcavicepsScobifolium,GenevertonicusQuimbyi,NeotesseraVitripalpus,PalpatophoraGlyphodorsalis,PalpatophoraUtiliformis,PalpatophoraUtiliformisGrandis,PorrectofrontusMechadeus,UnidentiaOblongaris,UnidentiaObtusamaxillaAzureus

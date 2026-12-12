@@ -33,6 +33,11 @@ public class OcclupanIDController {
         return ResponseEntity.ok("OK");
     }
 
+    @GetMapping("/modelVersion")
+    public ResponseEntity<String> modelVersion() {
+        return ResponseEntity.ok(classifierService.getModelVersion());
+    }
+
     @PostMapping(value = "/predict", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
     public PredictionResponse predict(@RequestParam("image") MultipartFile file) throws IOException {
         if (file.isEmpty()) {
