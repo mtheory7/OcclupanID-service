@@ -8,6 +8,8 @@ Genus/species names come from the amazing [HORG - The Holotypic Occlupanid Resea
 ### Endpoint `/predict` - `POST`
 This endpoint accepts a multipart/form-data request parameter "image" to classify by genus/species.
 
+Note: Although the frontend that currently uses this only sends an image of size 224x224px, this endpoint can accept any sized image and square-center-crops the image before classifying.
+
 Example JSON response on successful call
 ```json
 {
